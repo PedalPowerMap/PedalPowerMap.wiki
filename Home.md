@@ -1,4 +1,4 @@
-
+![Pedal Power ACT logo](https://github.com/PedalPowerMap/PedalPowerMap/blob/main/logo-blue.jpg)
 
 Welcome to the PedalPowerMap wiki!
 
