@@ -13,3 +13,8 @@ This was broken down into the 5 electorates due to its size and limitations with
 The ACT footpaths data can in turn be devolved into several types of paths:
 
 Footpaths
+
+On road bike lanes
+
+Shared paths
+
